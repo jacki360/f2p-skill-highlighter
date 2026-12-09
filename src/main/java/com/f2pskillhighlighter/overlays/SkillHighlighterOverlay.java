@@ -13,7 +13,7 @@ import javax.inject.Inject;
 import net.runelite.api.Client;
 import net.runelite.api.gameval.InterfaceID;
 import net.runelite.api.widgets.Widget;
-import net.runelite.api.widgets.WidgetInfo;
+import net.runelite.api.widgets.ComponentID;
 import net.runelite.client.ui.overlay.Overlay;
 import net.runelite.client.ui.overlay.OverlayLayer;
 import net.runelite.client.ui.overlay.OverlayPosition;
@@ -44,7 +44,7 @@ public class SkillHighlighterOverlay extends Overlay
             return null;
         }
 
-        Widget container = client.getWidget(WidgetInfo.SKILLS_CONTAINER);
+        Widget container = client.getWidget(ComponentID.SKILLS_CONTAINER);
 
         if (container == null || container.isHidden())
         {
