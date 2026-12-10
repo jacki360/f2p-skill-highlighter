@@ -4,7 +4,7 @@ package com.f2pskillhighlighter;
 import net.runelite.client.RuneLite;
 import net.runelite.client.externalplugins.ExternalPluginManager;
 
-public class SkillHihgligtherPluginTest
+public class SkillHihglighterPluginTest
 {
     public static void main(String[] args) throws Exception
     {
